@@ -37,7 +37,7 @@ def format_for_notion(request):
 
     return {
         'clockify_id': request.get('id'),
-        'title': f"{request.get('userName')} - Urlaub",
+        'title': f"{request.get('userName')} - Time Off",
         'person': request.get('userName'),
         'email': request.get('userEmail'),
         'date': {
